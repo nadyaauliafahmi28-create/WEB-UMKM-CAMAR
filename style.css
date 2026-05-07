@@ -1,0 +1,505 @@
+:root {
+    --primary: #e63946;
+    --accent: #ff9f1c;
+    --white: #ffffff;
+    --bg: #fff7f0;
+    --text: #2b2d42;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* HEADER */
+.main-header {
+    background: linear-gradient(rgba(230,57,70,0.8), rgba(230,57,70,0.8)),
+    url('udang.png');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* NAV */
+.nav-wrapper {
+    position: sticky;
+    top: 0;
+    background: white;
+}
+
+.step-bar {
+    display: flex;
+    overflow-x: auto;
+}
+
+.step-item {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+    color: gray;
+    font-size: 0.85rem;
+}
+
+.step-item.active {
+    color: var(--primary);
+    border-bottom: 3px solid var(--primary);
+}
+
+/* CONTENT */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: var(--primary);
+}
+
+/* ACTOR */
+.actor-flex {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.actor-card {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+/* CHIP */
+.uc-chip {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 20px;
+    background: #ffe5d9;
+}
+
+/* RELATION */
+.rel-box {
+    background:#fff3e0;
+    padding:15px;
+    border-radius:10px;
+    margin:10px 0;
+}
+
+/* ACTIVITY */
+.activity {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-align: center;
+}
+
+.act { padding:10px; background:#ffe5d9; margin:5px; }
+
+.start { width:15px;height:15px;background:black;border-radius:50%;margin:auto;}
+.end { width:15px;height:15px;border:3px solid black;border-radius:50%;margin:auto;}
+
+.step-section {
+    padding: 40px;
+    background: #f8f9fc;
+}
+
+.step-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.usecase-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.usecase-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.usecase-card:hover {
+    transform: translateY(-5px);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.actor-type {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.usecase-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    background: #fdecea;        /* merah soft */
+    color: #c0392b;             /* teks merah */
+    padding: 10px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    display: inline-block;
+    border: 1px solid #f5c6cb;
+    transition: 0.3s;
+}
+
+/* HOVER BIAR INTERAKTIF */
+.usecase-list span:hover {
+    background: #c0392b;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+.icon-circle.green {
+    color: #fff;
+}
+
+.usecase-card:nth-child(3) .icon {
+    color: #2ecc71;
+}
+
+/* JUDUL + GARIS MERAH */
+.step-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.step-title .line {
+    width: 5px;
+    height: 60px;
+    background: var(--primary); /* MERAH */
+    border-radius: 5px;
+}
+
+.step-title h2 {
+    text-align: center;
+    margin: 0;
+    color: var(--primary); /* MERAH */
+}
+
+/* KONTEN */
+.relation-content {
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* SUB JUDUL (MERAH SOFT) */
+.relation-content h3 {
+    margin-top: 25px;
+    color: var(--primary);
+}
+
+/* TEKS */
+.relation-content p {
+    margin: 4px 0;
+    color: var(--text-light);
+    transition: 0.2s;
+}
+
+/* HOVER BIAR HIDUP */
+.relation-content p:hover {
+    color: var(--primary);
+    transform: scale(1.03);
+}
+
+/* BOX INCLUDE & EXTEND (BIAR KELIHATAN) */
+.relation-content h3:nth-of-type(2),
+.relation-content h3:nth-of-type(3) {
+    background: #fdecea;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.uml-img {
+    width: 100%;
+    max-width: 700px; /* batas biar ga kegedean */
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    object-fit: contain;
+}
+
+/* Optional: kalau mau ukuran beda */
+.uml-img.small { max-width: 400px; }
+.uml-img.medium { max-width: 600px; }
+.uml-img.large { max-width: 900px; }
+
+/* Biar ada efek hover dikit */
+.uml-img:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* BUBBLE + PANAH */
+.usecase-list span {
+    position: relative;
+    background: #fdecea;
+    color: #e63946;
+    padding: 10px 16px 10px 28px; /* kiri lebih lebar untuk panah */
+    border-radius: 20px;
+    font-size: 14px;
+    border: 1px solid #f5c6cb;
+    transition: 0.2s;
+    display: inline-block;
+}
+
+/* ICON PANAH */
+.usecase-list span::before {
+    content: "➝";
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 14px;
+    color: #e63946;
+}
+
+/* HOVER */
+.usecase-list span:hover {
+    background: #e63946;
+    color: #fff;
+}
+
+.usecase-list span:hover::before {
+    color: #fff;
+}
+
+/* GAMBAR */
+.diagram-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.diagram-box img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* UPLOAD */
+.upload-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.upload-box input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* PENJELASAN */
+.penjelasan {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.penjelasan h3 {
+    color: #e63946;
+    margin-bottom: 10px;
+}
+
+.penjelasan textarea {
+    width: 100%;
+    min-height: 120px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-family: inherit;
+    resize: none;
+}
+
+/* GAMBAR */
+.diagram-box {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.diagram-box img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* BOX PENJELASAN */
+.penjelasan-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.penjelasan-box h3 {
+    color: #e63946;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* TIMELINE */
+.timeline {
+    position: relative;
+    margin-left: 20px;
+    padding-left: 20px;
+    border-left: 3px solid #e63946;
+}
+
+/* ITEM */
+.timeline-item {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* NOMOR */
+.timeline-item .number {
+    position: absolute;
+    left: -35px;
+    top: 0;
+    background: #e63946;
+    color: white;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 25px;
+    font-size: 12px;
+}
+
+/* TEXT */
+.timeline-item p {
+    margin: 0;
+    background: #fdecea;
+    padding: 10px 15px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* HOVER */
+.timeline-item p:hover {
+    background: #e63946;
+    color: white;
+    transition: 0.2s;
+}
+
+/* JUDUL */
+.title-step {
+    text-align: center;
+    color: #e63946;
+    margin-bottom: 20px;
+}
+
+/* GAMBAR */
+.diagram-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.diagram-box img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* DESKRIPSI */
+.desc-box {
+    background: #fdecea;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* JUDUL */
+.title-step {
+    text-align: center;
+    color: #e63946;
+    margin-bottom: 20px;
+}
+
+/* GAMBAR */
+.diagram-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.diagram-box img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* HOVER BIAR HIDUP */
+.diagram-box img:hover {
+    transform: scale(1.02);
+}
+
+/* DESKRIPSI */
+.desc-box {
+    background: #fdecea;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.refleksi-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.ref-item {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 4px solid #e63946;
+}
+
+.ref-item h3 {
+    color: #e63946;
+    margin-bottom: 5px;
+}
+
+.ref-item p {
+    color: #555;
+    line-height: 1.6;
+}

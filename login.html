@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Admin</title>
+    <link rel="stylesheet" href="style copy.css">
+</head>
+<body>
+
+<div class="login-container">
+    <form class="login-box" onsubmit="return loginAdmin()">
+        <h2>Login Admin</h2>
+
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+
+        <button type="submit">Login</button>
+        <p id="error-msg"></p>
+    </form>
+</div>
+
+<script>
+function loginAdmin() {
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
+
+    if(user === "admin" && pass === "123") {
+        alert("Login berhasil!");
+        window.location.href = "admin.html";
+    } else {
+        document.getElementById("error-msg").innerText = "Username atau password salah!";
+    }
+
+    return false;
+}
+</script>
+
+</body>
+</html>>

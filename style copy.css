@@ -1,0 +1,307 @@
+/* ===================== */
+/* RESET */
+/* ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* ===================== */
+/* CONTAINER */
+/* ===================== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ===================== */
+/* HEADER */
+/* ===================== */
+header {
+    background: linear-gradient(135deg, #f9c74f, #f9844a);
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* NAV */
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* underline animasi */
+nav a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: white;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+/* tombol login */
+.login-btn {
+    background: white;
+    color: #f9844a;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.login-btn:hover {
+    background: #333;
+    color: white;
+}
+
+/* ===================== */
+/* HERO */
+/* ===================== */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('makan.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    color: white;
+    max-width: 600px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.btn {
+    background: #f9c74f;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #f9844a;
+    color: white;
+}
+
+/* ===================== */
+/* CONTENT (SEMUA HALAMAN) */
+/* ===================== */
+.content {
+    background: linear-gradient(to bottom, #fff3c4, #ffffff);
+    margin-top: -60px;
+    padding: 40px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* JUDUL SECTION */
+.content h2 {
+    font-size: 28px;
+    color: #fb8500;
+    margin-bottom: 10px;
+}
+
+/* GARIS BAWAH */
+.content h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(45deg, #ffb703, #fb8500);
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+/* TEXT */
+.content p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* ===================== */
+/* GALERI */
+/* ===================== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* IMAGE */
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* ===================== */
+/* MENU */
+/* ===================== */
+.menu-section {
+    padding: 40px 20px;
+    background: #fffbea;
+    text-align: center;
+}
+
+.menu-title {
+    font-size: 28px;
+    color: #fb8500;
+}
+
+.kategori {
+    margin-top: 30px;
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-card {
+    background: #fff;
+    padding: 15px;
+    width: 180px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-card p {
+    color: #fb8500;
+    font-weight: bold;
+}
+
+.menu-card button {
+    background: #ffb703;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ===================== */
+/* TENTANG */
+/* ===================== */
+.tentang-section {
+    padding: 50px 20px;
+    background: #fffbea;
+    text-align: center;
+}
+
+.tentang-box {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: justify;
+    line-height: 1.7;
+}
+
+/* ===================== */
+/* LOGIN */
+/* ===================== */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f9c74f, #f9844a);
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #f9c74f;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

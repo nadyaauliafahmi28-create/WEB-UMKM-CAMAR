@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Sistem Informasi UMKM Makanan Camar</title>
+
+<body>
+
+
+<header class="main-header">
+<h1>UMKM Makanan Camar</h1>
+<p>Sistem Informasi Penjualan & Pemesanan</p>
+</header>
+
+<div class="nav-wrapper">
+<nav class="step-bar">
+<a href="#step1" class="step-item active">1</a>
+<a href="#step2" class="step-item">2</a>
+<a href="#step3" class="step-item">3</a>
+<a href="#step4" class="step-item">4</a>
+<a href="#step5" class="step-item">5</a>
+<a href="#step6" class="step-item">6</a>
+<a href="#step7" class="step-item">7</a>
+<a href="#step8" class="step-item">8</a>
+<a href="#step9" class="step-item">9</a>
+<a href="#step10" class="step-item">10</a>
+</nav>
+</div>
+
+<div class="container">
+
+<!-- STEP 1 -->
+<section id="step1">
+<h2>Step 1: Deskripsi</h2>
+<p>
+UMKM Camar adalah usaha kuliner yang menghadirkan makanan rumahan khas Padang dan saat ini telah menggunakan sistem berbasis website untuk mempermudah layanan kepada pelanggan. Melalui website ini, pengguna dapat melihat daftar menu secara lengkap, mengetahui informasi harga, melakukan pemesanan secara online, serta berinteraksi dengan admin tanpa harus datang langsung ke lokasi. Sistem ini dibuat untuk meningkatkan efisiensi pelayanan, memperluas jangkauan pemasaran, serta memberikan pengalaman yang lebih praktis, cepat, dan modern bagi pelanggan dalam mengakses produk UMKM Camar
+</p>
+</section>
+
+<!-- STEP 2 -->
+<section id="step2">
+    <h2 class="title-step">Step 2: Identifikasi Aktor</h2>
+
+    <div class="actor-flex">
+
+        <!-- Pelanggan -->
+        <div class="actor-card">
+            <div class="icon-circle red">👤</div>
+            <h3>Pelanggan</h3>
+            <span class="actor-role">Primary Actor</span>
+
+            <ul>
+                <li>Melihat daftar menu</li>
+                <li>Memesan makanan</li>
+                <li>Mengirim pesan</li>
+                <li>Melakukan pembayaran</li>
+            </ul>
+        </div>
+
+        <!-- Admin -->
+        <div class="actor-card">
+            <div class="icon-circle dark">⚙️</div>
+            <h3>Admin</h3>
+            <span class="actor-role">Secondary Actor</span>
+
+            <ul>
+                <li>Mengelola menu makanan</li>
+                <li>Menerima pesanan</li>
+                <li>Mengonfirmasi pesanan</li>
+                <li>Mengelola data transaksi</li>
+            </ul>
+        </div>
+
+        <!-- Sistem Pembayaran QRIS -->
+        <div class="actor-card">
+            <div class="icon-circle green">💳</div>
+            <h3>Sistem Pembayaran (QRIS)</h3>
+            <span class="actor-role">External System</span>
+
+            <ul>
+                <li>Memproses pembayaran</li>
+                <li>Menampilkan QR Code</li>
+                <li>Memberikan status pembayaran</li>
+                <li>Mengirim notifikasi transaksi</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- STEP 3 -->
+<section id="step3" class="step-section">
+    <h2>Step 3: Identifikasi Use Case</h2>
+
+    <div class="usecase-container">
+
+        <!-- Pengunjung -->
+        <div class="usecase-card">
+            <div class="icon">👤</div>
+            <h3>Use Case: Pelanggan</h3>
+
+            <div class="usecase-list">
+                <span>Akses untuk melihat daftar menu makanan</span>
+                <span>Melakukan pemesanan secara online</span>
+                <span>Mengirim pesan kepada pihak admin</span>
+                <span>Melakukan pembayaran melalui sistem yang tersedia</span>
+            </div>
+        </div>
+
+        <!-- Admin -->
+        <div class="usecase-card">
+            <div class="icon">🛠️</div>
+            <h3>Use Case: Admin</h3>
+
+            <div class="usecase-list">
+                <span>Mengatur dan memperbarui menu makanan</span>
+                <span>Mengelola pesanan yang masuk</span>
+                <span>Melakukan konfirmasi terhadap pesanan pelanggan</span>
+                <span>Mengelola dan memantau data transaksi</span>
+            </div>
+        </div>
+
+        <!-- Sistem Pembayaran QRIS -->
+        <div class="usecase-card">
+            <div class="icon">💳</div>
+            <h3>Use Case: Sistem Pembayaran (QRIS)</h3>
+
+            <div class="usecase-list">
+                <span>Menyediakan QR Code sebagai metode pembayaran</span>
+                <span>Memproses pembayaran dari pelanggan</span>
+                <span>Memberikan informasi status pembayaran</span>
+                <span>Mengirim notifikasi hasil transaksi</span>
+            </div>
+        </div>
+
+    </div>
+</section>-->>
+
+<!-- STEP 4 -->
+<section id="step4" class="step-section">
+
+    <div class="step-title">
+        <div class="line"></div>
+        <h2>Step 4: Hubungan Aktor <br>& Use Case</h2>
+    </div>
+
+    <div class="relation-content">
+
+        <!-- ASSOCIATION -->
+        <h3>🔗 Association (Asosiasi)</h3>
+        <p>Pelanggan → Login</p>
+        <p>Pelanggan → Melihat Menu</p>
+        <p>Pelanggan → Memesan Makanan</p>
+        <p>Pelanggan → Melakukan Pembayaran</p>
+        <p>Admin → Mengelola Menu</p>
+        <p>Admin → Mengelola Pesanan</p>
+        <p>QRIS → Proses Pembayaran</p>
+
+        <!-- INCLUDE -->
+        <h3>📌 «include» (Wajib)</h3>
+        <p>Memesan Makanan → include Pilih Menu</p>
+        <p>Memesan Makanan → include Tambah Keranjang</p>
+        <p>Pembayaran → include Proses Pembayaran (QRIS)</p>
+        <p>Login → include Validasi Akun</p>
+
+        <!-- EXTEND -->
+        <h3>✨ «extend» (Opsional)</h3>
+        <p>Lacak Pesanan → extend Memesan Makanan</p>
+        <p>Kirim Pesan → extend Interaksi Pelanggan</p>
+        <p>Beri Ulasan → extend Lacak Pesanan</p>
+        <p>Pembatalan Pesanan → extend Memesan Makanan</p>
+
+    </div>
+
+</section>
+
+<!-- STEP 5 -->
+<section id="step5">
+<h2>Step 5: Use Case Diagram</h2>
+<img src="diagram.png" class="uml-img large">
+</section>
+
+<!-- STEP 6 -->
+<section id="step6" class="step-section">
+
+    <h2 class="title-step">Step 6: Activity Diagram </h2>
+
+    <!-- GAMBAR -->
+    <div class="diagram-box">
+        <img src="activity.jpeg" alt="Diagram Sistem">
+    </div>
+
+    <!-- PENJELASAN -->
+    <div class="penjelasan-box">
+
+        <h3>Alur Sistem Pemesanan</h3>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span class="number">1</span>
+                <p>Pelanggan melihat daftar menu</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="number">2</span>
+                <p>Pelanggan memilih dan memesan makanan</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="number">3</span>
+                <p>Pesanan masuk ke keranjang</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="number">4</span>
+                <p>Pelanggan memilih metode pembayaran QRIS</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="number">5</span>
+                <p>Sistem menampilkan QR Code</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="number">6</span>
+                <p>QRIS memproses pembayaran</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="number">7</span>
+                <p>Status pembayaran dikirim ke sistem</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="number">8</span>
+                <p>Admin melakukan konfirmasi pesanan</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="number">9</span>
+                <p>Pesanan selesai</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SEQUENCE DIAGRAM -->
+<section class="step-section">
+
+    <h2 class="title-step">Step 7: Sequence Diagram</h2>
+
+    <!-- GAMBAR -->
+    <div class="diagram-box">
+        <img src="squad.jpeg" alt="Sequence Diagram">
+    </div>
+
+    <!-- PENJELASAN SINGKAT -->
+    <div class="desc-box">
+        <p>
+            Diagram ini menggambarkan alur interaksi antara pelanggan, sistem, admin,
+            dan sistem pembayaran (QRIS) dalam proses pemesanan makanan hingga
+            konfirmasi transaksi.
+        </p>
+    </div>
+
+</section>
+
+<!-- CLASS DIAGRAM -->
+<section class="step-section">
+
+    <h2 class="title-step">Step 8: Class Diagram</h2>
+
+    <!-- GAMBAR -->
+    <div class="diagram-box">
+        <img src="class.jpg" alt="Class Diagram Sistem">
+    </div>
+
+    <!-- PENJELASAN SINGKAT -->
+    <div class="desc-box">
+        <p>
+            Class diagram ini menggambarkan struktur sistem yang terdiri dari beberapa
+            kelas utama seperti pelanggan, admin, pesanan, dan transaksi. Setiap kelas
+            saling terhubung untuk mendukung proses pemesanan hingga pembayaran dalam sistem.
+        </p>
+    </div>
+
+</section>
+
+<!-- STEP 9 -->
+<section id="step9">
+<h2>Step 9: prototype </h2>
+
+<!-- TOMBOL KE WEBSITE -->
+    <div style="text-align:center; margin:20px 0;">
+        <a href="index copy.html" target="_blank" 
+           style="background:#004aad; color:white; padding:12px 25px; border-radius:8px; text-decoration:none;">
+           🔗 Buka Website
+        </a>
+    </div>
+
+    <!-- ATAU TAMPILKAN LANGSUNG -->
+    <iframe src="index copy.html" 
+            style="width:100%; height:500px; border-radius:12px; border:1px solid #e2e8f0;">
+    </iframe>
+
+    <div class="tip-box">
+        Prototype ini merupakan hasil implementasi dari Use Case, Activity, dan Class Diagram.
+    </div>
+</section>
+
+<!-- STEP 10 -->
+<section id="step10" class="step-section">
+
+    <h2 class="title-step">Step 10: Login & Refleksi Sistem</h2>
+
+    <div class="refleksi-box">
+
+        <div class="ref-item">
+            <p>
+                Fitur login pada website UMKM Camar berfungsi sebagai akses utama bagi pengguna untuk masuk ke dalam sistem sesuai dengan perannya, seperti admin maupun pelanggan, sehingga keamanan data dan pengelolaan sistem menjadi lebih terkontrol. Melalui proses login dengan username dan password, pengguna dapat mengakses berbagai fitur seperti melihat menu, melakukan pemesanan, serta mengelola data pesanan dan transaksi.
+Secara keseluruhan, penerapan sistem website pada UMKM Camar memberikan kemudahan baik bagi pelanggan maupun admin dalam menjalankan aktivitas secara lebih praktis dan efisien. Pelanggan dapat melakukan pemesanan tanpa harus datang langsung, sementara admin dapat mengelola data dengan lebih terstruktur. Namun, sistem ini masih dapat dikembangkan lebih lanjut, seperti penambahan fitur notifikasi otomatis, metode pembayaran yang lebih beragam, serta peningkatan tampilan antarmuka agar lebih menarik dan interaktif..
+            </p>
+        </div>
+
+
+    </div>
+
+</section>
+
+</div>
+<script>
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll(".step-item");
+
+// KLIK NAVBAR → pindah + aktif
+navLinks.forEach(link => {
+    link.addEventListener("click", function(e) {
+        e.preventDefault();
+
+        const targetId = this.getAttribute("href");
+        const target = document.querySelector(targetId);
+
+        window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: "smooth"
+        });
+
+        // set active
+        navLinks.forEach(l => l.classList.remove("active"));
+        this.classList.add("active");
+    });
+});
+
+// SCROLL → auto detect aktif
+window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+
+        if (scrollY >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+    });
+});
+</script>
+</body>
+</html>
